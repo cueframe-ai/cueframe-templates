@@ -240,8 +240,8 @@
       "required": true,
       "label": "Peregrine Falcons in Yosemite, the full NPS master",
       "sample": {
-        "url": "https://cdn.cueframe.ai/templates/yosemite-peregrines/peregrine-falcons-in-yosemite-1080p.mp4",
-        "sha256": "b84ebdee4f52f78e8b9771bfdaee1c0a41e8d3cfc8ffb8bc0ff68713482096ab",
+        "url": "https://cdn.cueframe.ai/templates/sha256/d9a495298be47dba444c74b1a4dfa7a5db504b8f38fef3744013a4f9e25fea34.mp4",
+        "sha256": "d9a495298be47dba444c74b1a4dfa7a5db504b8f38fef3744013a4f9e25fea34",
         "mimeType": "video/mp4",
         "durationSec": 428.0276
       },

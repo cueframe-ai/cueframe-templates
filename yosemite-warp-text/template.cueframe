@@ -69,8 +69,8 @@
       "required": true,
       "label": "Waterfall footage",
       "sample": {
-        "url": "https://cdn.cueframe.ai/templates/yosemite-warp-text/yosemite-upper-falls-sample.mp4",
-        "sha256": "adc93b5a139ec1a7d2ba6cbd8c2e5a0b58e7d7a6fb55ae8006ef9e7452b19d45",
+        "url": "https://cdn.cueframe.ai/templates/sha256/bd1b1364c9d887f62c2ba25b5e94edf9727f5a0f25ef2b1cd310762ee61b6c4c.mp4",
+        "sha256": "bd1b1364c9d887f62c2ba25b5e94edf9727f5a0f25ef2b1cd310762ee61b6c4c",
         "mimeType": "video/mp4",
         "durationSec": 16.016
       }
