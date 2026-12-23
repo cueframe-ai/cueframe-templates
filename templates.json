@@ -37,7 +37,7 @@
     },
     {
       "slug": "yosemite-warp-text",
-      "documentSha256": "2a32c46fbf2a497df6ea1db94fe582e3e0a05cd1aefaa8684722e3b48fbe4b66",
+      "documentSha256": "7524f55afbb7d5bd634af4fd8074b06118d9675765023529e9d9805fb5a0d17c",
       "title": "Carved by water",
       "category": "Motion design",
       "format": "16:9",
@@ -49,11 +49,12 @@
       "details": [
         "Oversized title card",
         "Editable title text and colour",
-        "Ambient sound"
+        "Ambient sound",
+        "Optional place, supporting text, counter and CueFrame logo"
       ],
       "prompt": "Make an 8-second landscape film using waterfall footage. Fade up oversized amber typography reading “Carved by water” over the footage, with natural ambient sound. Keep the title, footage, and sound independently editable. Use my footage if I supply it; otherwise help me find suitable licensed footage.",
       "template": "https://github.com/cueframe-ai/cueframe-templates/tree/main/yosemite-warp-text",
-      "projectTemplate": "https://raw.githubusercontent.com/cueframe-ai/cueframe-templates/main/artifacts/2a32c46fbf2a497df6ea1db94fe582e3e0a05cd1aefaa8684722e3b48fbe4b66.cueframe",
+      "projectTemplate": "https://raw.githubusercontent.com/cueframe-ai/cueframe-templates/main/artifacts/7524f55afbb7d5bd634af4fd8074b06118d9675765023529e9d9805fb5a0d17c.cueframe",
       "original": {
         "label": "Yosemite Upper Falls, CueFrame archive footage"
       },
@@ -76,6 +77,36 @@
           "type": "color",
           "required": true,
           "label": "Title color"
+        },
+        {
+          "name": "place",
+          "type": "string",
+          "required": false,
+          "label": "Place"
+        },
+        {
+          "name": "strapline",
+          "type": "string",
+          "required": false,
+          "label": "Line below title"
+        },
+        {
+          "name": "credit",
+          "type": "string",
+          "required": false,
+          "label": "Second line below title"
+        },
+        {
+          "name": "counter",
+          "type": "string",
+          "required": false,
+          "label": "Counter"
+        },
+        {
+          "name": "showLogo",
+          "type": "boolean",
+          "required": false,
+          "label": "Show CueFrame logo"
         }
       ],
       "presets": [
