@@ -32,3 +32,15 @@ Until 2026-10-13 the title was a WebGL2 WarpText shader component (ported from
 React Bits, MIT) and the footage carried a colour grade. Neither executes on
 the HyperFrames-only kernel; the document now carries the native card and no
 grade (see the [CHANGELOG](../CHANGELOG.md)).
+
+The optional Place, Line below title, Second line below title and Counter inputs
+accept empty text. Empty labels (including the counter's dot and the supporting
+rule when both supporting lines are empty) draw nothing. Show CueFrame logo can
+be switched off. This is the card's sample logo; project brand-kit logos are
+rendered separately by the existing brand layer.
+
+Base parameter defaults are empty text and no sample logo. The Carved and Granite
+presets retain the sample labels and logo. The editor uses those preset values
+when the sample is selected, and base defaults for personal footage; text edited
+by the user survives footage changes. Existing projects and older content-addressed
+documents retain their saved HTML.
